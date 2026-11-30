@@ -1,0 +1,8 @@
+{
+ "release": 2,
+ "notes": "",
+ "zip": "update.zip",
+ "sha256": "adc88c6b4dc0e82fa9c8ff320e4d02475c96186531c75584ff04f13b9c38c3b9",
+ "sig": "ESLXN1RT_vUZckmOHATXVpOH4VFqhbDmcWvBmdAsPsLPmZYemOsz2iUPX3GEmuteTQIJQ9nmwTEUt3JyFkMrAg",
+ "python": "3.12"
+}
