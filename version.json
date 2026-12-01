@@ -1,9 +1,9 @@
 {
- "release": 7,
- "version": "1.6",
- "notes": "DOW VIDEO LUON",
+ "release": 8,
+ "version": "1.7",
+ "notes": "",
  "zip": "update.zip",
- "sha256": "b74fab0659e06fb84126375a237299b0fa0397ad9b89e453a9c84ddce0c57895",
- "sig": "54DvjRhx5iI9c9H9JUTn086mEM44eO6cjLihUqSzaWsraIaF1Knz0YIvF_c2geWiCHoa4upekWCXyDdkLWV-BA",
+ "sha256": "e69c47428d85f39c722abf4aa6d2f9d7d06dba7d0f3c2cb0a1fa40bc8e9267b4",
+ "sig": "zJx8ODrMD6ttequHJ_IDzkDOV2ak3kW64cYwwh1WBDepTMZVxESlvjis0xYclZEQJCw_Grp_QwYZsqd5RwZZAw",
  "python": "3.12"
 }
