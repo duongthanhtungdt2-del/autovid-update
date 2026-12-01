@@ -1,9 +1,9 @@
 {
- "release": 5,
- "version": "1.4",
- "notes": "",
+ "release": 6,
+ "version": "1.5",
+ "notes": "TAIVIDEO",
  "zip": "update.zip",
- "sha256": "370d209ca0ab488d67b963ecec1d97b1c23544b63f3567c96ac0a6c0197f12d3",
- "sig": "s7q2n8wnKA9_WNSmlSysFYi0H4BgedkZax_jLBQNlgOxChVAMkge7UsZr8_Bb7U0yPiuoHeBulrrYVCMRBGIBQ",
+ "sha256": "10ca2b987da78907de19abb726a44b6fbf5f618d0ec7fc4486d42abac71985ff",
+ "sig": "3IUX5v5E1eVH0DC6qMAvQOQBMBB2U6S3ikGAuIo4OvIXG2IDm9-JXFbb7hzoGnyiD1zPttqPS91Gd9VWQLiuAA",
  "python": "3.12"
 }
