@@ -1,9 +1,9 @@
 {
- "release": 8,
- "version": "1.7",
+ "release": 9,
+ "version": "1.8",
  "notes": "",
  "zip": "update.zip",
- "sha256": "e69c47428d85f39c722abf4aa6d2f9d7d06dba7d0f3c2cb0a1fa40bc8e9267b4",
- "sig": "zJx8ODrMD6ttequHJ_IDzkDOV2ak3kW64cYwwh1WBDepTMZVxESlvjis0xYclZEQJCw_Grp_QwYZsqd5RwZZAw",
+ "sha256": "fa617cc8e2f76fe5936dff9ed3f9969f6b8c5bcbb8c4de68a0ebe04a7c468398",
+ "sig": "3jdzOp36_EsjHvsDALqVNU0UHQKU42dDR_LizotOC4nLdX5J1JpuxtbZ-XPxni5BIgBp0_SqYgzCfyO6onT_CQ",
  "python": "3.12"
 }
