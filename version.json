@@ -1,9 +1,9 @@
 {
- "release": 4,
- "version": "1.3",
+ "release": 5,
+ "version": "1.4",
  "notes": "",
  "zip": "update.zip",
- "sha256": "1014285aed12528c87900ee105369f545716220815615a9f3f92f555b5ad0b7a",
- "sig": "AA5sOa-r6qD1ItsHVrDcfXw4oUPgrVhE6REY0pezk6isuEopx4VOcEudW1UgqK99E4AC5Fy4Vfy5Az7s8EObCQ",
+ "sha256": "370d209ca0ab488d67b963ecec1d97b1c23544b63f3567c96ac0a6c0197f12d3",
+ "sig": "s7q2n8wnKA9_WNSmlSysFYi0H4BgedkZax_jLBQNlgOxChVAMkge7UsZr8_Bb7U0yPiuoHeBulrrYVCMRBGIBQ",
  "python": "3.12"
 }
