@@ -1,9 +1,9 @@
 {
- "release": 6,
- "version": "1.5",
- "notes": "TAIVIDEO",
+ "release": 7,
+ "version": "1.6",
+ "notes": "DOW VIDEO LUON",
  "zip": "update.zip",
- "sha256": "10ca2b987da78907de19abb726a44b6fbf5f618d0ec7fc4486d42abac71985ff",
- "sig": "3IUX5v5E1eVH0DC6qMAvQOQBMBB2U6S3ikGAuIo4OvIXG2IDm9-JXFbb7hzoGnyiD1zPttqPS91Gd9VWQLiuAA",
+ "sha256": "b74fab0659e06fb84126375a237299b0fa0397ad9b89e453a9c84ddce0c57895",
+ "sig": "54DvjRhx5iI9c9H9JUTn086mEM44eO6cjLihUqSzaWsraIaF1Knz0YIvF_c2geWiCHoa4upekWCXyDdkLWV-BA",
  "python": "3.12"
 }
