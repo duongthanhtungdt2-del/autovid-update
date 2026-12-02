@@ -1,9 +1,9 @@
 {
- "release": 13,
- "version": "1.12",
- "notes": "THONG BAO QUA TELEGRAM",
+ "release": 14,
+ "version": "1.13",
+ "notes": "TAI DOUYIN",
  "zip": "update.zip",
- "sha256": "3b81821188e1d842a257e1aae1d4f49eea6f5bc72b5a66d940ae46566090d9f2",
- "sig": "d32oUIERPQoYqkjgq5iMdixSOoRYa1R0g0WxvB2pM_zBbee2j7cXbPamCp8X4wwzuGrYy9PPJGfB6viUUhfDBQ",
+ "sha256": "fea8afaaa31ae0b5491c62b8d3ad2a9dea3facb2cac0715ad615f4d5257868a8",
+ "sig": "KC1i8b_HS7XBZjwxQnWUUdy90mZRmahLG6UeC_Oak2JTTtXST14kSwUIteCnZjkitmcz5EQxNbwQBRQPbLSyAQ",
  "python": "3.12"
 }
