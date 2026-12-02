@@ -1,9 +1,9 @@
 {
- "release": 14,
- "version": "1.13",
- "notes": "TAI DOUYIN",
+ "release": 15,
+ "version": "1.14",
+ "notes": "",
  "zip": "update.zip",
- "sha256": "fea8afaaa31ae0b5491c62b8d3ad2a9dea3facb2cac0715ad615f4d5257868a8",
- "sig": "KC1i8b_HS7XBZjwxQnWUUdy90mZRmahLG6UeC_Oak2JTTtXST14kSwUIteCnZjkitmcz5EQxNbwQBRQPbLSyAQ",
+ "sha256": "82ed5dc76e707b5102f518d069dfc3ac1752391842cc49ee77f6cb071c5e014a",
+ "sig": "GI2B_1GQEID3TEv9MYI7cidS6-cNEt-u83NgRT7w91DfPOl4FUf6ng2Jay4JeA0G13IRJWKRaGKAiZFNcdkiDw",
  "python": "3.12"
 }
