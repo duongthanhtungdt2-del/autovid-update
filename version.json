@@ -1,9 +1,9 @@
 {
- "release": 15,
- "version": "1.14",
- "notes": "",
+ "release": 16,
+ "version": "1.15",
+ "notes": "TU EDIT VIDEO LOAI BO LOI",
  "zip": "update.zip",
- "sha256": "82ed5dc76e707b5102f518d069dfc3ac1752391842cc49ee77f6cb071c5e014a",
- "sig": "GI2B_1GQEID3TEv9MYI7cidS6-cNEt-u83NgRT7w91DfPOl4FUf6ng2Jay4JeA0G13IRJWKRaGKAiZFNcdkiDw",
+ "sha256": "b7f9999f2575889d3133394d5f662311e3580683d477b8a38052228faf0234cc",
+ "sig": "XMTCp9GYRQqGgettlYMJGZkKDDArUmgP4HSYhC9Q2MF_qL7xRSg3dQiBplBt19oMWxxQfxP21N72KpDs9oWzAQ",
  "python": "3.12"
 }
