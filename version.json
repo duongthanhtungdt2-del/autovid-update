@@ -1,9 +1,9 @@
 {
- "release": 16,
- "version": "1.15",
- "notes": "TU EDIT VIDEO LOAI BO LOI",
+ "release": 18,
+ "version": "1.17",
+ "notes": "Làm nét video HD + chỉnh màu; chỉnh ngắt nghỉ dấu câu giọng saydi; thêm giọng ElevenLabs",
  "zip": "update.zip",
- "sha256": "b7f9999f2575889d3133394d5f662311e3580683d477b8a38052228faf0234cc",
- "sig": "XMTCp9GYRQqGgettlYMJGZkKDDArUmgP4HSYhC9Q2MF_qL7xRSg3dQiBplBt19oMWxxQfxP21N72KpDs9oWzAQ",
+ "sha256": "de1e87269884d48b674f6564f943308be11711004a92461725e229b38abaef42",
+ "sig": "jzXjo4vslW1dSPrviMHARxqGriF5S2gvHCmp0uzb49ojh6JR6Mv0D-SihpdTKtBh6-ejFjjriDSIY9eNZoW3DQ",
  "python": "3.12"
 }
