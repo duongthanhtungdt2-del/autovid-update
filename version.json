@@ -1,9 +1,9 @@
 {
- "release": 18,
- "version": "1.17",
- "notes": "Làm nét video HD + chỉnh màu; chỉnh ngắt nghỉ dấu câu giọng saydi; thêm giọng ElevenLabs",
+ "release": 19,
+ "version": "1.18",
+ "notes": "",
  "zip": "update.zip",
- "sha256": "de1e87269884d48b674f6564f943308be11711004a92461725e229b38abaef42",
- "sig": "jzXjo4vslW1dSPrviMHARxqGriF5S2gvHCmp0uzb49ojh6JR6Mv0D-SihpdTKtBh6-ejFjjriDSIY9eNZoW3DQ",
+ "sha256": "f6532685de0b715255ab3a0d5d3a8fa961c1df243c58c59b2793a455aba102e1",
+ "sig": "tSBfm4EOkDuA-5woznvUzH_zhMnrgBk5nnggsNwosqdDeVfZw_J84b9HtLH6MPwLNzys2TeTYzvHDsAGghovAg",
  "python": "3.12"
 }
